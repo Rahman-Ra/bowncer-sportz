@@ -1,0 +1,135 @@
+.about-hero {
+  padding-top: clamp(2rem, 4vw, 3rem);
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+}
+
+.about-hero__title {
+  margin-top: 0.5rem;
+  max-width: 11ch;
+  font-size: clamp(4.4rem, 10vw, 8.2rem);
+  line-height: 0.84;
+}
+
+.about-card,
+.timeline-item,
+.directors-list,
+.credentials-card,
+.activities-card {
+  padding: 1.45rem;
+}
+
+.about-mission blockquote {
+  margin: 0;
+  max-width: 22ch;
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-style: italic;
+  line-height: 0.94;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.timeline-item {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.timeline-item__year {
+  color: var(--amber);
+  font-family: 'Space Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+}
+
+.timeline-item h3,
+.director-item h3 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.timeline-item p,
+.director-item p,
+.activities-card p {
+  color: rgba(240, 237, 230, 0.84);
+}
+
+.directors-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.directors-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.director-item + .director-item {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(245, 166, 35, 0.14);
+}
+
+.credentials-card__title {
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+  font-size: clamp(2.6rem, 4vw, 4rem);
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.credentials-grid div {
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(245, 166, 35, 0.14);
+  display: grid;
+  gap: 0.3rem;
+}
+
+.credentials-grid span {
+  color: var(--amber);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.credentials-grid strong {
+  line-height: 1.4;
+}
+
+.credentials-grid__wide {
+  grid-column: 1 / -1;
+}
+
+.activities-card p {
+  font-size: 1.05rem;
+}
+
+@media (max-width: 1000px) {
+  .timeline,
+  .directors-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .timeline,
+  .directors-grid,
+  .credentials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero__title,
+  .about-mission blockquote {
+    max-width: 100%;
+  }
+}

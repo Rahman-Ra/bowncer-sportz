@@ -1,0 +1,8 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Photo Coming Soon</title>
+  <desc id="desc">Placeholder image with dark green background and amber text.</desc>
+  <rect width="300" height="200" rx="20" fill="#0a1a0f"/>
+  <rect x="18" y="18" width="264" height="164" rx="16" fill="#0f1f12" stroke="#f5a623" stroke-opacity="0.18"/>
+  <path d="M52 144H248" stroke="#b8f542" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 8" opacity="0.45"/>
+  <text x="150" y="102" fill="#f5a623" font-family="Bebas Neue, Arial, sans-serif" font-size="30" text-anchor="middle" letter-spacing="1.5">Photo Coming Soon</text>
+</svg>
